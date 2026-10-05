@@ -5,7 +5,7 @@
 			<Preset id="0" displayName="mln_preset_right">
 				<Entry varId="MLNAlign" value="0"/>
 				<Entry varId="MLNPosX" value="95"/>
-				<Entry varId="MLNPosY" value="60"/>
+				<Entry varId="MLNPosY" value="50"/>
 				<Entry varId="MLNScale" value="55"/>
 				<Entry varId="MLNMaxVisible" value="5"/>
 				<Entry varId="MLNHold" value="2"/>
@@ -13,7 +13,7 @@
 			<Preset id="1" displayName="mln_preset_left">
 				<Entry varId="MLNAlign" value="1"/>
 				<Entry varId="MLNPosX" value="5"/>
-				<Entry varId="MLNPosY" value="60"/>
+				<Entry varId="MLNPosY" value="50"/>
 				<Entry varId="MLNScale" value="55"/>
 				<Entry varId="MLNMaxVisible" value="5"/>
 				<Entry varId="MLNHold" value="2"/>

@@ -93,6 +93,10 @@ def build(title: str, mod_name: str, readme: str, game_root: Path, output_root: 
         data = path.read_bytes()
         if path.suffix in (".ws", ".xml"):
             text = read_text(data)
+            if mod_name == "modModernLootNotifications":
+                text = text.replace('<Entry varId="MLNPosY" value="60"/>', '<Entry varId="MLNPosY" value="50"/>')
+                text = text.replace("'MLNPosY', \"60\"", "'MLNPosY', \"50\"")
+                text = text.replace("'MLNPosY', 60,", "'MLNPosY', 50,")
             if path.suffix == ".xml":
                 text = text.replace('encoding="UTF-16"', 'encoding="UTF-8"', 1)
                 ElementTree.fromstring(text)
@@ -134,7 +138,7 @@ def build(title: str, mod_name: str, readme: str, game_root: Path, output_root: 
         "added_localization_keys": LOOT_MENU_KEYS if mod_name == "modModernLootNotifications" else {},
         "conversions": conversions,
         "source_sha256": original_hashes,
-        "output_sha256": {str(path.relative_to(output)): hash_file(path) for path in output.rglob("*") if path.is_file()},
+        "output_sha256": {str(path.relative_to(output)): hash_file(path) for path in sorted(output.rglob("*")) if path.is_file()},
         "runtime_tested": False,
     }
     (output / "migration-report.json").write_text(json.dumps(report, indent=2) + "\n", encoding="utf-8")

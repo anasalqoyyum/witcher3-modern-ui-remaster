@@ -136,7 +136,7 @@ class CR4HudModulePickedItemsInfo extends CR4HudModuleBase
 
 		wrote = EnsureSettingDefault( 'MLNAlign', "0" ) || wrote;
 		wrote = EnsureSettingDefault( 'MLNPosX', "95" ) || wrote;
-		wrote = EnsureSettingDefault( 'MLNPosY', "60" ) || wrote;
+		wrote = EnsureSettingDefault( 'MLNPosY', "50" ) || wrote;
 		wrote = EnsureSettingDefault( 'MLNScale', "55" ) || wrote;
 		wrote = EnsureSettingDefault( 'MLNMaxVisible', "5" ) || wrote;
 		wrote = EnsureSettingDefault( 'MLNHold', "2" ) || wrote;
@@ -159,7 +159,7 @@ class CR4HudModulePickedItemsInfo extends CR4HudModuleBase
 		configObject = m_flashValueStorage.CreateTempFlashObject();
 
 		configObject.SetMemberFlashNumber( "xPct", GetSettingFloat( 'MLNPosX', 95, 1, 99 ) / 100 );
-		configObject.SetMemberFlashNumber( "yPct", GetSettingFloat( 'MLNPosY', 60, 1, 99 ) / 100 );
+		configObject.SetMemberFlashNumber( "yPct", GetSettingFloat( 'MLNPosY', 50, 1, 99 ) / 100 );
 		configObject.SetMemberFlashNumber( "scale", GetSettingFloat( 'MLNScale', 55, 40, 120 ) / 100 );
 		configObject.SetMemberFlashInt( "maxVisible", RoundF( GetSettingFloat( 'MLNMaxVisible', 5, 1, 8 ) ) );
 		configObject.SetMemberFlashNumber( "holdMs", GetSettingFloat( 'MLNHold', 2, 1, 6 ) * 1000 );
