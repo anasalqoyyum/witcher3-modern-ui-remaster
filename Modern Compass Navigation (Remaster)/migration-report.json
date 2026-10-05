@@ -175,7 +175,8 @@
     "Use name-typed quest worlds and recognize empty/AN_Undefined worlds",
     "Encode current area names as integer IDs for FactsSet/FactsQuerySum",
     "Pass the current area name to GetWorldPathFromAreaType",
-    "Use MCN6_RM_ cache keys to separate name-based area IDs from old numeric areas"
+    "Use MCN6_RM_ cache keys to separate name-based area IDs from old numeric areas",
+    "Set the default vertical offset to 10 to avoid overlapping the breath UI"
   ],
   "source_sha256": {
     "bin/config/r4game/user_config_matrix/pc/modCompassNavigation.xml": "c6123f399e92ed33441452089f666d6d273669b358eb73b150a9630023760757",
@@ -204,6 +205,7 @@
   },
   "output_sha256": {
     "README.md": "1feaad82e6c8077350663aca46fdb910a5ec2d63631aef99ad52036243ec294c",
+    "bin/config/r4game/user_config_matrix/pc/modCompassNavigation.xml": "c73fccb371e6f15935ce4d2f39e13d0d08fdd2ab49c6382defc348307b89419c",
     "mods/modModernCompassNavigation/content/ar.w3strings": "d2ec7dacd85fbbdf98eb728c6954ae331879c9848be46ded5920c08bdab983ed",
     "mods/modModernCompassNavigation/content/blob0.bundle": "b5a485045bb87d7a0b9295325ec9ee42d0869ec04d8c06a661796e24ce2227bf",
     "mods/modModernCompassNavigation/content/br.w3strings": "7da5308acd9c7880af815112e51cae462d02616c969d78949e79a8f7a8693d9b",
@@ -222,11 +224,10 @@
     "mods/modModernCompassNavigation/content/metadata.store": "4b50c7c10bb98d95b65345920149bfb4019e7a87288e44deb620bfdc316bdd56",
     "mods/modModernCompassNavigation/content/pl.w3strings": "2c1fba23b5c1b8cc5691892a5a543bc9e7eac1d635f80943ae369de605072dd1",
     "mods/modModernCompassNavigation/content/ru.w3strings": "db2a04ffc91b87486b32f4c8a165593dfa1f3cd466f748cd9b805268db44802c",
-    "mods/modModernCompassNavigation/content/tr.w3strings": "021a14a9e60e9f534b0eb0d203c193c552e29a44a1515ab5e753fd5039ccebe8",
-    "mods/modModernCompassNavigation/content/zh.w3strings": "d50dafcd15f98e234ae7b1990913bbfffe93cf36067883b2be4954a27a36419f",
     "mods/modModernCompassNavigation/content/scripts/local/modCompassHooks.ws": "155ef55fd0d2bb002f202bf7a241894d2e1872ec9b2c8609952300d3ab885581",
-    "mods/modModernCompassNavigation/content/scripts/local/modCompassShared.ws": "e1eb79d68d4893a005d25d1615e6193df979291dc02c804a4677681e754d11f0",
-    "bin/config/r4game/user_config_matrix/pc/modCompassNavigation.xml": "cdddf966c50d741415c164fc663f6bb9614f1449af8874fe2f2ef32ea1743688"
+    "mods/modModernCompassNavigation/content/scripts/local/modCompassShared.ws": "ddcaf56f6a45274f82e5d6be26bc43d8408beb4df54bed1644d294da162ff495",
+    "mods/modModernCompassNavigation/content/tr.w3strings": "021a14a9e60e9f534b0eb0d203c193c552e29a44a1515ab5e753fd5039ccebe8",
+    "mods/modModernCompassNavigation/content/zh.w3strings": "d50dafcd15f98e234ae7b1990913bbfffe93cf36067883b2be4954a27a36419f"
   },
   "runtime_tested": false,
   "remaining_checks": [

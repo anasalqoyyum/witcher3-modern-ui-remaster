@@ -118,7 +118,7 @@
 				<Entry varId="MCNOpacity" value="75"/>
 				<Entry varId="MCNWidth" value="30"/>
 				<Entry varId="MCNOffsetX" value="0"/>
-				<Entry varId="MCNOffsetY" value="40"/>
+				<Entry varId="MCNOffsetY" value="10"/>
 			</Preset>
 			<Preset id="1" displayName="mcn_preset_bottom">
 				<Entry varId="MCNPosition" value="1"/>

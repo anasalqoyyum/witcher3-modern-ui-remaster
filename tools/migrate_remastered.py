@@ -166,6 +166,7 @@ def migrate_shared_script(text: str) -> str:
         ("area = manager.GetCurrentArea();", "area = NameToFlashUInt( manager.GetCurrentArea() );", 3),
         ("manager.GetWorldPathFromAreaType( area )", "manager.GetWorldPathFromAreaType( manager.GetCurrentArea() )", 1),
         ('"MCN5_"', '"MCN6_RM_"', 1),
+        ("'MCNOffsetY', \"40\", true", "'MCNOffsetY', \"10\", true", 1),
     ]
     for before, after, expected_count in replacements:
         if text.count(before) != expected_count:
@@ -199,6 +200,7 @@ def main() -> None:
                 text = migrate_shared_script(text)
             if path.suffix == ".xml":
                 text = text.replace('encoding="UTF-16"', 'encoding="UTF-8"', 1)
+                text = text.replace('<Entry varId="MCNOffsetY" value="40"/>', '<Entry varId="MCNOffsetY" value="10"/>', 1)
                 ElementTree.fromstring(text)
             target.write_bytes(text.encode("utf-8"))
             conversions.append({"file": str(path.relative_to(source)), "conversion": "UTF-16 to UTF-8"})
@@ -231,9 +233,10 @@ def main() -> None:
             "Encode current area names as integer IDs for FactsSet/FactsQuerySum",
             "Pass the current area name to GetWorldPathFromAreaType",
             "Use MCN6_RM_ cache keys to separate name-based area IDs from old numeric areas",
+            "Set the default vertical offset to 10 to avoid overlapping the breath UI",
         ],
         "source_sha256": original_hashes,
-        "output_sha256": {str(path.relative_to(output)): hash_file(path) for path in output.rglob("*") if path.is_file()},
+        "output_sha256": {str(path.relative_to(output)): hash_file(path) for path in sorted(output.rglob("*")) if path.is_file()},
         "runtime_tested": False,
         "remaining_checks": ["Game script compilation", "Compass UI rendering", "Menu loading and translated labels", "Quest scan restores tracking", "Quick tracking", "Fast travel and save/reload"],
     }

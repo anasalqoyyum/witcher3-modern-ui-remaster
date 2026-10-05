@@ -2556,7 +2556,7 @@ function ModernCompassApplyDefaultSettings() : void
 	wrote = ModernCompassEnsureDefault( config, 'MCNLayout', 'MCNOpacity', "75" ) || wrote;
 	wrote = ModernCompassEnsureDefault( config, 'MCNLayout', 'MCNWidth', "30" ) || wrote;
 	wrote = ModernCompassEnsureDefault( config, 'MCNLayout', 'MCNOffsetX', "0", true ) || wrote;
-	wrote = ModernCompassEnsureDefault( config, 'MCNLayout', 'MCNOffsetY', "40", true ) || wrote;
+	wrote = ModernCompassEnsureDefault( config, 'MCNLayout', 'MCNOffsetY', "10", true ) || wrote;
 	wrote = ModernCompassEnsureDefault( config, 'MCNTexts', 'MCNShowDistance', "true" ) || wrote;
 	wrote = ModernCompassEnsureDefault( config, 'MCNTexts', 'MCNDistSize', "100" ) || wrote;
 	wrote = ModernCompassEnsureDefault( config, 'MCNTexts', 'MCNDistPos', "0" ) || wrote;
