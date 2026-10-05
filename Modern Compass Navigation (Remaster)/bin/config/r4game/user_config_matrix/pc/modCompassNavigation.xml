@@ -1,0 +1,372 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<UserConfig>
+	<Group id="MCNGeneral" displayName="Mods.mcn_menu.mcn_sec_general">
+		<PresetsArray>
+			<Preset id="0" displayName="mcn_preset_default">
+				<Entry varId="MCNEnabled" value="true"/>
+				<Entry varId="MCNMarkerMode" value="0"/>
+				<Entry varId="MCNPinEnabled" value="true"/>
+				<Entry varId="MCNPinMode" value="0"/>
+				<Entry varId="MCNPinRange" value="5"/>
+				<Entry varId="MCNShowMode" value="0"/>
+				<Entry varId="MCNShowLinger" value="10"/>
+				<Entry varId="MCNHideInCombat" value="true"/>
+				<Entry varId="MCNWeatherTime" value="0"/>
+				<Entry varId="MCNClock" value="0"/>
+				<Entry varId="MCNBuffedMonster" value="true"/>
+			</Preset>
+			<Preset id="1" displayName="mcn_preset_immersive">
+				<Entry varId="MCNEnabled" value="true"/>
+				<Entry varId="MCNMarkerMode" value="0"/>
+				<Entry varId="MCNPinEnabled" value="true"/>
+				<Entry varId="MCNPinMode" value="1"/>
+				<Entry varId="MCNPinRange" value="5"/>
+				<Entry varId="MCNShowMode" value="3"/>
+				<Entry varId="MCNShowLinger" value="10"/>
+				<Entry varId="MCNHideInCombat" value="true"/>
+				<Entry varId="MCNWeatherTime" value="3"/>
+				<Entry varId="MCNClock" value="0"/>
+				<Entry varId="MCNBuffedMonster" value="false"/>
+			</Preset>
+		</PresetsArray>
+		<VisibleVars>
+			<Var id="MCNEnabled" displayName="mcn_enabled" displayType="TOGGLE"/>
+			<Var id="MCNMarkerMode" displayName="mcn_marker_mode" displayType="OPTIONS" tags="customNames">
+				<OptionsArray>
+					<Option id="0" displayName="mcn_markers_all">
+						<Entry varId="MCNMarkerMode" value="0"/>
+					</Option>
+					<Option id="1" displayName="mcn_markers_unique">
+						<Entry varId="MCNMarkerMode" value="1"/>
+					</Option>
+				</OptionsArray>
+			</Var>
+			<Var id="MCNPinEnabled" displayName="mcn_pin_enabled" displayType="TOGGLE"/>
+			<Var id="MCNPinMode" displayName="mcn_pin_mode" displayType="OPTIONS" tags="customNames">
+				<OptionsArray>
+					<Option id="0" displayName="mcn_pin_interactive">
+						<Entry varId="MCNPinMode" value="0"/>
+					</Option>
+					<Option id="1" displayName="mcn_pin_quests">
+						<Entry varId="MCNPinMode" value="1"/>
+					</Option>
+				</OptionsArray>
+			</Var>
+			<Var id="MCNPinRange" displayName="mcn_pin_range" displayType="SLIDER;1;20;19"/>
+			<Var id="MCNShowMode" displayName="mcn_show_mode" displayType="OPTIONS" tags="customNames">
+				<OptionsArray>
+					<Option id="0" displayName="mcn_mode_always">
+						<Entry varId="MCNShowMode" value="0"/>
+					</Option>
+					<Option id="1" displayName="mcn_mode_senses">
+						<Entry varId="MCNShowMode" value="1"/>
+					</Option>
+					<Option id="2" displayName="mcn_mode_horse">
+						<Entry varId="MCNShowMode" value="2"/>
+					</Option>
+					<Option id="3" displayName="mcn_mode_senses_mounted">
+						<Entry varId="MCNShowMode" value="3"/>
+					</Option>
+					<Option id="4" displayName="mcn_mode_moving">
+						<Entry varId="MCNShowMode" value="4"/>
+					</Option>
+					<Option id="5" displayName="mcn_mode_never">
+						<Entry varId="MCNShowMode" value="5"/>
+					</Option>
+				</OptionsArray>
+			</Var>
+			<Var id="MCNShowLinger" displayName="mcn_show_linger" displayType="SLIDER;0;60;60"/>
+			<Var id="MCNHideInCombat" displayName="mcn_hide_combat" displayType="TOGGLE"/>
+			<Var id="MCNWeatherTime" displayName="mcn_weather_time" displayType="OPTIONS" tags="customNames">
+				<OptionsArray>
+					<Option id="0" displayName="mcn_wt_both">
+						<Entry varId="MCNWeatherTime" value="0"/>
+					</Option>
+					<Option id="1" displayName="mcn_wt_weather">
+						<Entry varId="MCNWeatherTime" value="1"/>
+					</Option>
+					<Option id="2" displayName="mcn_wt_time">
+						<Entry varId="MCNWeatherTime" value="2"/>
+					</Option>
+					<Option id="3" displayName="mcn_wt_hide">
+						<Entry varId="MCNWeatherTime" value="3"/>
+					</Option>
+				</OptionsArray>
+			</Var>
+			<Var id="MCNClock" displayName="mcn_clock" displayType="OPTIONS" tags="customNames">
+				<OptionsArray>
+					<Option id="0" displayName="mcn_clock_auto">
+						<Entry varId="MCNClock" value="0"/>
+					</Option>
+					<Option id="1" displayName="mcn_clock_12">
+						<Entry varId="MCNClock" value="1"/>
+					</Option>
+					<Option id="2" displayName="mcn_clock_24">
+						<Entry varId="MCNClock" value="2"/>
+					</Option>
+				</OptionsArray>
+			</Var>
+			<Var id="MCNBuffedMonster" displayName="mcn_buffed_monster" displayType="TOGGLE"/>
+		</VisibleVars>
+	</Group>
+	<Group id="MCNLayout" displayName="Mods.mcn_menu.mcn_sec_layout">
+		<PresetsArray>
+			<Preset id="0" displayName="mcn_preset_default">
+				<Entry varId="MCNPosition" value="0"/>
+				<Entry varId="MCNScale" value="70"/>
+				<Entry varId="MCNHeight" value="70"/>
+				<Entry varId="MCNOpacity" value="75"/>
+				<Entry varId="MCNWidth" value="30"/>
+				<Entry varId="MCNOffsetX" value="0"/>
+				<Entry varId="MCNOffsetY" value="40"/>
+			</Preset>
+			<Preset id="1" displayName="mcn_preset_bottom">
+				<Entry varId="MCNPosition" value="1"/>
+				<Entry varId="MCNScale" value="70"/>
+				<Entry varId="MCNHeight" value="70"/>
+				<Entry varId="MCNOpacity" value="75"/>
+				<Entry varId="MCNWidth" value="30"/>
+				<Entry varId="MCNOffsetX" value="0"/>
+				<Entry varId="MCNOffsetY" value="-30"/>
+			</Preset>
+		</PresetsArray>
+		<VisibleVars>
+			<Var id="MCNPosition" displayName="mcn_position" displayType="OPTIONS" tags="customNames">
+				<OptionsArray>
+					<Option id="0" displayName="mcn_pos_top">
+						<Entry varId="MCNPosition" value="0"/>
+					</Option>
+					<Option id="1" displayName="mcn_pos_bottom">
+						<Entry varId="MCNPosition" value="1"/>
+					</Option>
+				</OptionsArray>
+			</Var>
+			<Var id="MCNScale" displayName="mcn_scale" displayType="SLIDER;50;150;50"/>
+			<Var id="MCNHeight" displayName="mcn_height" displayType="SLIDER;60;160;20"/>
+			<Var id="MCNOpacity" displayName="mcn_opacity" displayType="SLIDER;10;100;18"/>
+			<Var id="MCNWidth" displayName="mcn_width" displayType="SLIDER;30;90;30"/>
+			<Var id="MCNOffsetX" displayName="mcn_offset_x" displayType="SLIDER;-960;960;384"/>
+			<Var id="MCNOffsetY" displayName="mcn_offset_y" displayType="SLIDER;-540;540;216"/>
+		</VisibleVars>
+	</Group>
+	<Group id="MCNTexts" displayName="Mods.mcn_menu.mcn_sec_texts">
+		<PresetsArray>
+			<Preset id="0" displayName="mcn_preset_default">
+				<Entry varId="MCNShowDistance" value="true"/>
+				<Entry varId="MCNDistSize" value="100"/>
+				<Entry varId="MCNDistPos" value="0"/>
+				<Entry varId="MCNCenterName" value="true"/>
+				<Entry varId="MCNCenterPos" value="1"/>
+				<Entry varId="MCNCenterSize" value="150"/>
+				<Entry varId="MCNObjName" value="true"/>
+				<Entry varId="MCNObjPos" value="0"/>
+				<Entry varId="MCNObjSize" value="150"/>
+			</Preset>
+			<Preset id="1" displayName="mcn_preset_no_text">
+				<Entry varId="MCNShowDistance" value="false"/>
+				<Entry varId="MCNDistSize" value="100"/>
+				<Entry varId="MCNDistPos" value="0"/>
+				<Entry varId="MCNCenterName" value="false"/>
+				<Entry varId="MCNCenterPos" value="1"/>
+				<Entry varId="MCNCenterSize" value="150"/>
+				<Entry varId="MCNObjName" value="false"/>
+				<Entry varId="MCNObjPos" value="0"/>
+				<Entry varId="MCNObjSize" value="150"/>
+			</Preset>
+		</PresetsArray>
+		<VisibleVars>
+			<Var id="MCNShowDistance" displayName="mcn_show_dist" displayType="TOGGLE"/>
+			<Var id="MCNDistSize" displayName="mcn_dist_size" displayType="SLIDER;70;150;16"/>
+			<Var id="MCNDistPos" displayName="mcn_dist_pos" displayType="OPTIONS" tags="customNames">
+				<OptionsArray>
+					<Option id="0" displayName="mcn_dist_below">
+						<Entry varId="MCNDistPos" value="0"/>
+					</Option>
+					<Option id="1" displayName="mcn_dist_above">
+						<Entry varId="MCNDistPos" value="1"/>
+					</Option>
+				</OptionsArray>
+			</Var>
+			<Var id="MCNCenterName" displayName="mcn_center_name" displayType="TOGGLE"/>
+			<Var id="MCNCenterPos" displayName="mcn_center_pos" displayType="OPTIONS" tags="customNames">
+				<OptionsArray>
+					<Option id="0" displayName="mcn_dist_below">
+						<Entry varId="MCNCenterPos" value="0"/>
+					</Option>
+					<Option id="1" displayName="mcn_dist_above">
+						<Entry varId="MCNCenterPos" value="1"/>
+					</Option>
+				</OptionsArray>
+			</Var>
+			<Var id="MCNCenterSize" displayName="mcn_center_size" displayType="SLIDER;80;160;16"/>
+			<Var id="MCNObjName" displayName="mcn_obj_name" displayType="TOGGLE"/>
+			<Var id="MCNObjPos" displayName="mcn_obj_pos" displayType="OPTIONS" tags="customNames">
+				<OptionsArray>
+					<Option id="0" displayName="mcn_dist_below">
+						<Entry varId="MCNObjPos" value="0"/>
+					</Option>
+					<Option id="1" displayName="mcn_dist_above">
+						<Entry varId="MCNObjPos" value="1"/>
+					</Option>
+				</OptionsArray>
+			</Var>
+			<Var id="MCNObjSize" displayName="mcn_obj_size" displayType="SLIDER;80;160;16"/>
+		</VisibleVars>
+	</Group>
+	<Group id="MCNQuests" displayName="Mods.mcn_menu.mcn_sec_quests">
+		<PresetsArray>
+			<Preset id="0" displayName="mcn_preset_default">
+				<Entry varId="MCNActiveQuest" value="true"/>
+				<Entry varId="MCNOtherQuests" value="true"/>
+				<Entry varId="MCNQuickTrack" value="true"/>
+				<Entry varId="MCNQuestColor" value="1"/>
+				<Entry varId="MCNRangeQuests" value="150"/>
+				<Entry varId="MCNQuestGivers" value="true"/>
+				<Entry varId="MCNRangeGivers" value="150"/>
+			</Preset>
+			<Preset id="1" displayName="mcn_preset_tracked_only">
+				<Entry varId="MCNActiveQuest" value="true"/>
+				<Entry varId="MCNOtherQuests" value="false"/>
+				<Entry varId="MCNQuickTrack" value="true"/>
+				<Entry varId="MCNQuestColor" value="1"/>
+				<Entry varId="MCNRangeQuests" value="150"/>
+				<Entry varId="MCNQuestGivers" value="true"/>
+				<Entry varId="MCNRangeGivers" value="150"/>
+			</Preset>
+		</PresetsArray>
+		<VisibleVars>
+			<Var id="MCNActiveQuest" displayName="mcn_active_quest" displayType="TOGGLE"/>
+			<Var id="MCNOtherQuests" displayName="mcn_other_quests" displayType="TOGGLE"/>
+			<Var id="MCNQuickTrack" displayName="mcn_quick_track" displayType="TOGGLE"/>
+						<Var id="MCNQuestColor" displayName="mcn_quest_color" displayType="OPTIONS" tags="customNames">
+				<OptionsArray>
+					<Option id="0" displayName="mcn_color_vanilla">
+						<Entry varId="MCNQuestColor" value="0"/>
+					</Option>
+					<Option id="1" displayName="mcn_color_green">
+						<Entry varId="MCNQuestColor" value="1"/>
+					</Option>
+					<Option id="2" displayName="mcn_color_white">
+						<Entry varId="MCNQuestColor" value="2"/>
+					</Option>
+					<Option id="3" displayName="mcn_color_blue">
+						<Entry varId="MCNQuestColor" value="3"/>
+					</Option>
+					<Option id="4" displayName="mcn_color_cyan">
+						<Entry varId="MCNQuestColor" value="4"/>
+					</Option>
+					<Option id="5" displayName="mcn_color_purple">
+						<Entry varId="MCNQuestColor" value="5"/>
+					</Option>
+					<Option id="6" displayName="mcn_color_orange">
+						<Entry varId="MCNQuestColor" value="6"/>
+					</Option>
+					<Option id="7" displayName="mcn_color_yellow">
+						<Entry varId="MCNQuestColor" value="7"/>
+					</Option>
+					<Option id="8" displayName="mcn_color_pink">
+						<Entry varId="MCNQuestColor" value="8"/>
+					</Option>
+					<Option id="9" displayName="mcn_color_difficulty">
+						<Entry varId="MCNQuestColor" value="9"/>
+					</Option>
+					<Option id="10" displayName="mcn_color_qtype">
+						<Entry varId="MCNQuestColor" value="10"/>
+					</Option>
+				</OptionsArray>
+			</Var>
+			<Var id="MCNRangeQuests" displayName="mcn_range_quests" displayType="SLIDER;0;500;50"/>
+			<Var id="MCNQuestGivers" displayName="mcn_quest_givers" displayType="TOGGLE"/>
+			<Var id="MCNRangeGivers" displayName="mcn_range_givers" displayType="SLIDER;0;500;50"/>
+		</VisibleVars>
+	</Group>
+	<Group id="MCNMarkers" displayName="Mods.mcn_menu.mcn_sec_markers">
+		<PresetsArray>
+			<Preset id="0" displayName="mcn_preset_default">
+				<Entry varId="MCNHerbs" value="true"/>
+				<Entry varId="MCNRangeHerbs" value="50"/>
+				<Entry varId="MCNEnemies" value="true"/>
+				<Entry varId="MCNRangeEnemies" value="50"/>
+				<Entry varId="MCNPOI" value="true"/>
+				<Entry varId="MCNRangePOI" value="120"/>
+				<Entry varId="MCNNPCs" value="true"/>
+				<Entry varId="MCNRangeNPCs" value="75"/>
+				<Entry varId="MCNSignposts" value="true"/>
+				<Entry varId="MCNRangeSignposts" value="100"/>
+				<Entry varId="MCNBoats" value="true"/>
+				<Entry varId="MCNRangeBoats" value="50"/>
+				<Entry varId="MCNUserPins" value="true"/>
+				<Entry varId="MCNRoach" value="true"/>
+				<Entry varId="MCNRangeRoach" value="100"/>
+			</Preset>
+			<Preset id="1" displayName="mcn_preset_nearby">
+				<Entry varId="MCNHerbs" value="true"/>
+				<Entry varId="MCNRangeHerbs" value="30"/>
+				<Entry varId="MCNEnemies" value="true"/>
+				<Entry varId="MCNRangeEnemies" value="30"/>
+				<Entry varId="MCNPOI" value="true"/>
+				<Entry varId="MCNRangePOI" value="30"/>
+				<Entry varId="MCNNPCs" value="true"/>
+				<Entry varId="MCNRangeNPCs" value="30"/>
+				<Entry varId="MCNSignposts" value="true"/>
+				<Entry varId="MCNRangeSignposts" value="30"/>
+				<Entry varId="MCNBoats" value="true"/>
+				<Entry varId="MCNRangeBoats" value="30"/>
+				<Entry varId="MCNUserPins" value="true"/>
+				<Entry varId="MCNRoach" value="true"/>
+				<Entry varId="MCNRangeRoach" value="30"/>
+			</Preset>
+			<Preset id="2" displayName="mcn_preset_essentials">
+				<Entry varId="MCNHerbs" value="false"/>
+				<Entry varId="MCNRangeHerbs" value="50"/>
+				<Entry varId="MCNEnemies" value="true"/>
+				<Entry varId="MCNRangeEnemies" value="50"/>
+				<Entry varId="MCNPOI" value="false"/>
+				<Entry varId="MCNRangePOI" value="120"/>
+				<Entry varId="MCNNPCs" value="true"/>
+				<Entry varId="MCNRangeNPCs" value="75"/>
+				<Entry varId="MCNSignposts" value="true"/>
+				<Entry varId="MCNRangeSignposts" value="100"/>
+				<Entry varId="MCNBoats" value="false"/>
+				<Entry varId="MCNRangeBoats" value="50"/>
+				<Entry varId="MCNUserPins" value="false"/>
+				<Entry varId="MCNRoach" value="true"/>
+				<Entry varId="MCNRangeRoach" value="100"/>
+			</Preset>
+			<Preset id="3" displayName="mcn_preset_essentials_nearby">
+				<Entry varId="MCNHerbs" value="false"/>
+				<Entry varId="MCNRangeHerbs" value="30"/>
+				<Entry varId="MCNEnemies" value="true"/>
+				<Entry varId="MCNRangeEnemies" value="30"/>
+				<Entry varId="MCNPOI" value="false"/>
+				<Entry varId="MCNRangePOI" value="30"/>
+				<Entry varId="MCNNPCs" value="true"/>
+				<Entry varId="MCNRangeNPCs" value="30"/>
+				<Entry varId="MCNSignposts" value="true"/>
+				<Entry varId="MCNRangeSignposts" value="30"/>
+				<Entry varId="MCNBoats" value="false"/>
+				<Entry varId="MCNRangeBoats" value="30"/>
+				<Entry varId="MCNUserPins" value="false"/>
+				<Entry varId="MCNRoach" value="true"/>
+				<Entry varId="MCNRangeRoach" value="30"/>
+			</Preset>
+		</PresetsArray>
+		<VisibleVars>
+			<Var id="MCNHerbs" displayName="mcn_herbs" displayType="TOGGLE"/>
+			<Var id="MCNRangeHerbs" displayName="mcn_range_herbs" displayType="SLIDER;20;200;36"/>
+			<Var id="MCNEnemies" displayName="mcn_enemies" displayType="TOGGLE"/>
+			<Var id="MCNRangeEnemies" displayName="mcn_range_enemies" displayType="SLIDER;20;200;36"/>
+			<Var id="MCNPOI" displayName="mcn_poi" displayType="TOGGLE"/>
+			<Var id="MCNRangePOI" displayName="mcn_range_poi" displayType="SLIDER;0;150;30"/>
+			<Var id="MCNNPCs" displayName="mcn_npcs" displayType="TOGGLE"/>
+			<Var id="MCNRangeNPCs" displayName="mcn_range_npcs" displayType="SLIDER;0;150;30"/>
+			<Var id="MCNSignposts" displayName="mcn_signposts" displayType="TOGGLE"/>
+			<Var id="MCNRangeSignposts" displayName="mcn_range_signposts" displayType="SLIDER;0;150;30"/>
+			<Var id="MCNBoats" displayName="mcn_boats" displayType="TOGGLE"/>
+			<Var id="MCNRangeBoats" displayName="mcn_range_boats" displayType="SLIDER;0;200;40"/>
+			<Var id="MCNUserPins" displayName="mcn_user_pins" displayType="TOGGLE"/>
+			<Var id="MCNRoach" displayName="mcn_roach" displayType="TOGGLE"/>
+			<Var id="MCNRangeRoach" displayName="mcn_range_roach" displayType="SLIDER;0;500;50"/>
+		</VisibleVars>
+	</Group>
+</UserConfig>

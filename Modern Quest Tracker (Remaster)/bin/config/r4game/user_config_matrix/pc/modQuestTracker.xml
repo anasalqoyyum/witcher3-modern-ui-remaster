@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<UserConfig>
+	<Group id="QuestTracker" displayName="Mods.mqt_menu">
+		<PresetsArray>
+			<Preset id="0" displayName="mqt_preset_default">
+				<Entry varId="MQTMode" value="1"/>
+				<Entry varId="MQTFade" value="10"/>
+				<Entry varId="MQTHideCombat" value="true"/>
+				<Entry varId="MQTShowUpdate" value="true"/>
+				<Entry varId="MQTNear" value="false"/>
+				<Entry varId="MQTNearRange" value="50"/>
+				<Entry varId="MQTCorner" value="2"/>
+				<Entry varId="MQTScale" value="110"/>
+				<Entry varId="MQTOffY" value="28"/>
+				<Entry varId="MQTOpacity" value="100"/>
+				<Entry varId="MQTCurrentOnly" value="false"/>
+				<Entry varId="MQTDist" value="true"/>
+			</Preset>
+		</PresetsArray>
+		<VisibleVars>
+			<Var id="MQTMode" displayName="mqt_mode" displayType="OPTIONS" tags="customNames">
+				<OptionsArray>
+					<Option id="0" displayName="mqt_mode_always">
+						<Entry varId="MQTMode" value="0"/>
+					</Option>
+					<Option id="1" displayName="mqt_mode_explore">
+						<Entry varId="MQTMode" value="1"/>
+					</Option>
+					<Option id="2" displayName="mqt_mode_senses">
+						<Entry varId="MQTMode" value="2"/>
+					</Option>
+					<Option id="3" displayName="mqt_mode_hidden">
+						<Entry varId="MQTMode" value="3"/>
+					</Option>
+				</OptionsArray>
+			</Var>
+			<Var id="MQTFade" displayName="mqt_fade" displayType="SLIDER;0;60;60"/>
+			<Var id="MQTHideCombat" displayName="mqt_hide_combat" displayType="TOGGLE"/>
+			<Var id="MQTShowUpdate" displayName="mqt_show_update" displayType="TOGGLE"/>
+			<Var id="MQTNear" displayName="mqt_near" displayType="TOGGLE"/>
+			<Var id="MQTNearRange" displayName="mqt_near_range" displayType="SLIDER;10;200;19"/>
+			<Var id="MQTCorner" displayName="mqt_corner" displayType="OPTIONS" tags="customNames">
+				<OptionsArray>
+					<Option id="0" displayName="mqt_corner_br">
+						<Entry varId="MQTCorner" value="0"/>
+					</Option>
+					<Option id="1" displayName="mqt_corner_bl">
+						<Entry varId="MQTCorner" value="1"/>
+					</Option>
+					<Option id="2" displayName="mqt_corner_tr">
+						<Entry varId="MQTCorner" value="2"/>
+					</Option>
+					<Option id="3" displayName="mqt_corner_tl">
+						<Entry varId="MQTCorner" value="3"/>
+					</Option>
+				</OptionsArray>
+			</Var>
+			<Var id="MQTScale" displayName="mqt_scale" displayType="SLIDER;50;200;30"/>
+			<Var id="MQTOffY" displayName="mqt_off_y" displayType="SLIDER;-216;216;432"/>
+			<Var id="MQTOpacity" displayName="mqt_opacity" displayType="SLIDER;30;100;14"/>
+			<Var id="Separator" displayName="" displayType="SUBTLE_SEPARATOR"/>
+			<Var id="MQTCurrentOnly" displayName="mqt_current_only" displayType="TOGGLE"/>
+			<Var id="MQTDist" displayName="mqt_dist" displayType="TOGGLE"/>
+		</VisibleVars>
+	</Group>
+</UserConfig>

@@ -1,0 +1,12 @@
+{
+    "name": "modern quest tracker",
+    "modName": "ModernQuestTracker",
+    "version": "1.1.2",
+    "gameVersion": "",
+    "description": "Modern Quest Tracker",
+    "author": "",
+    "idSpace": 10000000,
+    "workshopId": 0,
+    "succesfullyCooked": true,
+    "dependencies": []
+}

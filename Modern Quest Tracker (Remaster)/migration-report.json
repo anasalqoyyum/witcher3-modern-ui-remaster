@@ -1,0 +1,213 @@
+{
+  "target": "PC Remastered, loose scripts, manual installation",
+  "game_root_checked": "/mnt/e/Games/Steam/steamapps/common/The Witcher 3",
+  "hooks_verified": [
+    "CR4HudModuleBase.AddHudModuleReference",
+    "CR4HudModuleBase.CanTick",
+    "CR4Game.OnConfigValueChanged"
+  ],
+  "removed_scripts": [],
+  "added_localization_keys": {},
+  "conversions": [
+    {
+      "file": "bin/config/r4game/user_config_matrix/pc/modQuestTracker.xml",
+      "conversion": "UTF-8"
+    },
+    {
+      "file": "mods/modQuestTracker/content/ar.w3strings",
+      "conversion": "v164 UTF-8",
+      "strings": 73,
+      "original_keys": 73,
+      "output_keys": 73,
+      "content_preserved": true
+    },
+    {
+      "file": "mods/modQuestTracker/content/br.w3strings",
+      "conversion": "v164 UTF-8",
+      "strings": 73,
+      "original_keys": 73,
+      "output_keys": 73,
+      "content_preserved": true
+    },
+    {
+      "file": "mods/modQuestTracker/content/cn.w3strings",
+      "conversion": "v164 UTF-8",
+      "strings": 73,
+      "original_keys": 73,
+      "output_keys": 73,
+      "content_preserved": true
+    },
+    {
+      "file": "mods/modQuestTracker/content/cz.w3strings",
+      "conversion": "v164 UTF-8",
+      "strings": 73,
+      "original_keys": 73,
+      "output_keys": 73,
+      "content_preserved": true
+    },
+    {
+      "file": "mods/modQuestTracker/content/de.w3strings",
+      "conversion": "v164 UTF-8",
+      "strings": 73,
+      "original_keys": 73,
+      "output_keys": 73,
+      "content_preserved": true
+    },
+    {
+      "file": "mods/modQuestTracker/content/en.w3strings",
+      "conversion": "v164 UTF-8",
+      "strings": 73,
+      "original_keys": 73,
+      "output_keys": 73,
+      "content_preserved": true
+    },
+    {
+      "file": "mods/modQuestTracker/content/es.w3strings",
+      "conversion": "v164 UTF-8",
+      "strings": 73,
+      "original_keys": 73,
+      "output_keys": 73,
+      "content_preserved": true
+    },
+    {
+      "file": "mods/modQuestTracker/content/esmx.w3strings",
+      "conversion": "v164 UTF-8",
+      "strings": 73,
+      "original_keys": 73,
+      "output_keys": 73,
+      "content_preserved": true
+    },
+    {
+      "file": "mods/modQuestTracker/content/fr.w3strings",
+      "conversion": "v164 UTF-8",
+      "strings": 73,
+      "original_keys": 73,
+      "output_keys": 73,
+      "content_preserved": true
+    },
+    {
+      "file": "mods/modQuestTracker/content/hu.w3strings",
+      "conversion": "v164 UTF-8",
+      "strings": 73,
+      "original_keys": 73,
+      "output_keys": 73,
+      "content_preserved": true
+    },
+    {
+      "file": "mods/modQuestTracker/content/it.w3strings",
+      "conversion": "v164 UTF-8",
+      "strings": 73,
+      "original_keys": 73,
+      "output_keys": 73,
+      "content_preserved": true
+    },
+    {
+      "file": "mods/modQuestTracker/content/jp.w3strings",
+      "conversion": "v164 UTF-8",
+      "strings": 73,
+      "original_keys": 73,
+      "output_keys": 73,
+      "content_preserved": true
+    },
+    {
+      "file": "mods/modQuestTracker/content/kr.w3strings",
+      "conversion": "v164 UTF-8",
+      "strings": 73,
+      "original_keys": 73,
+      "output_keys": 73,
+      "content_preserved": true
+    },
+    {
+      "file": "mods/modQuestTracker/content/pl.w3strings",
+      "conversion": "v164 UTF-8",
+      "strings": 73,
+      "original_keys": 73,
+      "output_keys": 73,
+      "content_preserved": true
+    },
+    {
+      "file": "mods/modQuestTracker/content/ru.w3strings",
+      "conversion": "v164 UTF-8",
+      "strings": 73,
+      "original_keys": 73,
+      "output_keys": 73,
+      "content_preserved": true
+    },
+    {
+      "file": "mods/modQuestTracker/content/scripts/local/modQuestTrackerHooks.ws",
+      "conversion": "UTF-8"
+    },
+    {
+      "file": "mods/modQuestTracker/content/scripts/local/modQuestTrackerShared.ws",
+      "conversion": "UTF-8"
+    },
+    {
+      "file": "mods/modQuestTracker/content/tr.w3strings",
+      "conversion": "v164 UTF-8",
+      "strings": 73,
+      "original_keys": 73,
+      "output_keys": 73,
+      "content_preserved": true
+    },
+    {
+      "file": "mods/modQuestTracker/content/zh.w3strings",
+      "conversion": "v164 UTF-8",
+      "strings": 73,
+      "original_keys": 73,
+      "output_keys": 73,
+      "content_preserved": true
+    }
+  ],
+  "source_sha256": {
+    "bin/config/r4game/user_config_matrix/pc/modQuestTracker.xml": "6f3336531a90cba7973c573594593d340993143254b9022bd331f7e8cad193d7",
+    "mods/modQuestTracker/content/ar.w3strings": "6bc7b61add2171407b999cee6119b6eab1a28f20b1a03dc6a85a3ce3186c8d8a",
+    "mods/modQuestTracker/content/blob0.bundle": "9e1c06b685466ba6bbf0d42218af9a836a88d40777846ac607204ef9a694e672",
+    "mods/modQuestTracker/content/br.w3strings": "775f63263acf4671689aa8a58e9bdf96d357491669a9bc2620cbdc867917e3d3",
+    "mods/modQuestTracker/content/cn.w3strings": "0a96b2506655a97eac9811bb47c95760ab185d2549fc84553f8eb3fb5b972c75",
+    "mods/modQuestTracker/content/cz.w3strings": "44f08a2f7267b9836ccd56eaa45174e7ad9a99c60d79d1abdf59889f5050a9cf",
+    "mods/modQuestTracker/content/de.w3strings": "f4a7088838bd3e9c912a317ab97516d28e65dd092bbb483ea49e7e2e968228ba",
+    "mods/modQuestTracker/content/en.w3strings": "07a631109d07f92d6e45546ad4803f32a057a33225c680b8850fc994d9fea2b4",
+    "mods/modQuestTracker/content/es.w3strings": "bc1bade60038b7a859f7e49222d8e003ccb9d5cb9fd66f018a7bff7c5cea86e3",
+    "mods/modQuestTracker/content/esmx.w3strings": "1f5331295adc7512e46df78915a1fbe9f320360d8bffda22ad4635c7dbfed37b",
+    "mods/modQuestTracker/content/fr.w3strings": "1fa2d38f1c22b7d1b1a839f756aef5d8977c8f96196f3472a4402b6938179c42",
+    "mods/modQuestTracker/content/hu.w3strings": "8003ccba73c26ae8cc379e9266c9f71982711d5392edfc7b0296d3202b7059da",
+    "mods/modQuestTracker/content/info.json": "7ffc0900431f3da722b2ac0fdb52b55ea52ea3079bed4be26c4050e21a9d2c66",
+    "mods/modQuestTracker/content/it.w3strings": "747ff3e648a99349f7d5b1a54875cff5e1afa0b69bf5abc7249daa7f25441f4e",
+    "mods/modQuestTracker/content/jp.w3strings": "6cf2b1380d8f2645cbed27cac9ecc1cf8919844f9e614286bccbe6f560cbf245",
+    "mods/modQuestTracker/content/kr.w3strings": "d7c2d55cecf656d7547540dc808534101df18ee04e4f6368040befbb1caca85c",
+    "mods/modQuestTracker/content/metadata.store": "4f6ea5a6cf60259eb64fe8f72d014d01f20cbb5fefc8b12b032d642cd83ccd06",
+    "mods/modQuestTracker/content/pl.w3strings": "c33f8a8e69f745bab1b24ac9f61b12f7ffb73e958ec0a4fb377dbdd609fab6bc",
+    "mods/modQuestTracker/content/ru.w3strings": "65625384ff67fea911bf6fe86682ace81c11c38ada3dba9413256e4770c50c2e",
+    "mods/modQuestTracker/content/scripts/local/modQuestTrackerHooks.ws": "b0293701f722b3a9431613de6c37a14b678fa9568f10687303337ac588dc1feb",
+    "mods/modQuestTracker/content/scripts/local/modQuestTrackerShared.ws": "c650cd09fde838b1d8de60c2978138c320daddb677d03fdbc37a731cab3f7653",
+    "mods/modQuestTracker/content/tr.w3strings": "a22535044f63856d53675a30a94521d5f19dce2d50e0d58986cf45be06e8bf54",
+    "mods/modQuestTracker/content/zh.w3strings": "6da9e113c62ca261ea744e32a636e1c2703af6645dccb1f6ff0c95894b27543c"
+  },
+  "output_sha256": {
+    "README.md": "9d0c47ba6b4b498c8fc01eb0ba06cbce022ef964c3970106cf7e9bb362e0561b",
+    "mods/modQuestTracker/content/ar.w3strings": "5b7508d1974864ff6f92d34880b252c7920e7d65da291e3f0ea4ade450bf69b2",
+    "mods/modQuestTracker/content/blob0.bundle": "9e1c06b685466ba6bbf0d42218af9a836a88d40777846ac607204ef9a694e672",
+    "mods/modQuestTracker/content/br.w3strings": "317a7122898e1d878de3485cb72090570d45db120cfe40448ef343c8fc85d0cf",
+    "mods/modQuestTracker/content/cn.w3strings": "2a8c5e991e5ecb114d1e4cdaef299ff55eb46333effc4c99abb368f3a08f96a0",
+    "mods/modQuestTracker/content/cz.w3strings": "6c265a404bfd2c17828ebd48419b53305a2f2b9404937c2ba40755e821ce29c6",
+    "mods/modQuestTracker/content/de.w3strings": "1bbf62299bc9295e34e3a25ea425cafea7fd41d380e858cffe99b06a4b7f2aae",
+    "mods/modQuestTracker/content/en.w3strings": "bde630ad173ae923bb1e12a76cda60248bf02f3ae5e379d5efc144ef23894726",
+    "mods/modQuestTracker/content/es.w3strings": "821ce9c814c2842f8d8dd3de6beb2a26230a2a794a183e6cd75124d4eac1cc40",
+    "mods/modQuestTracker/content/esmx.w3strings": "53385159193192b5c13bbbc98e16cf363b316392041dc9fa9bc7a1ca6995ae3a",
+    "mods/modQuestTracker/content/fr.w3strings": "5c14d4a2f0fcdecbc66a1ab24d97470ccebbe6909f8c6c34939fae797404b9e4",
+    "mods/modQuestTracker/content/hu.w3strings": "dd1f510ce9a8b57d7dbbcc1c277575b47f28b09dc6162c07d526572c64882293",
+    "mods/modQuestTracker/content/info.json": "fae8d4950b8ef5f41af3fbb2d23698a679d49976d90caad376c21482e48bc976",
+    "mods/modQuestTracker/content/it.w3strings": "07a970c78f964f67503902f26a2d14db4d36ff09bdbf4cdce8a4419aa6b73b62",
+    "mods/modQuestTracker/content/jp.w3strings": "eb0aac28b031afc9f813155e467348f8f352809752bb491ba1bac42da6501565",
+    "mods/modQuestTracker/content/kr.w3strings": "0e817acff8b395a37a9a9e56985279751691de216e00e4f54dbcf5a024a86152",
+    "mods/modQuestTracker/content/metadata.store": "4f6ea5a6cf60259eb64fe8f72d014d01f20cbb5fefc8b12b032d642cd83ccd06",
+    "mods/modQuestTracker/content/pl.w3strings": "e94c66e6debcbdd2abe67293c9fb752b2990921fc224ec567737f78979961c88",
+    "mods/modQuestTracker/content/ru.w3strings": "e2d3eb8a00c7794fb011733ccba3ebf6602245a1477e2a8c03d8bfe2afad4a96",
+    "mods/modQuestTracker/content/tr.w3strings": "eaa4ec7756722cc00c303f0f8fc40d414511347a12b54867c0d7ce544a0d9313",
+    "mods/modQuestTracker/content/zh.w3strings": "56f905c150c357fee5530825fc40748ab5bfef51150b659c8a7d375b01648824",
+    "mods/modQuestTracker/content/scripts/local/modQuestTrackerHooks.ws": "d42ce446196a274d3b6516badbba99c61747a0f364a115f148f29c43eda01f92",
+    "mods/modQuestTracker/content/scripts/local/modQuestTrackerShared.ws": "8837e1f15cc0dfac990f238914a682a8d2d3b4cdd0740f569cca0dede03db638",
+    "bin/config/r4game/user_config_matrix/pc/modQuestTracker.xml": "ba24437dbee32929d8901ee068d238c987c5c8067e2f5a5c845a8cae79b77229"
+  },
+  "runtime_tested": false
+}

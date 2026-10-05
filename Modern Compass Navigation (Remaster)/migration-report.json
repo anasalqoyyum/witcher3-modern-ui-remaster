@@ -1,0 +1,240 @@
+{
+  "target": "PC Remastered preview, loose scripts",
+  "game_root_checked": "/mnt/e/Games/Steam/steamapps/common/The Witcher 3",
+  "hooks": [
+    {
+      "method": "CR4HudModuleBase.AddHudModuleReference",
+      "game_script": "game/gui/hud/modules/hudModuleBase.ws",
+      "status": "signature matches"
+    },
+    {
+      "method": "CR4HudModuleBase.CanTick",
+      "game_script": "game/gui/hud/modules/hudModuleBase.ws",
+      "status": "signature matches"
+    },
+    {
+      "method": "CR4HudModuleQuests.OnQuestTrackingStarted",
+      "game_script": "game/gui/hud/modules/hudModuleQuests.ws",
+      "status": "signature matches"
+    },
+    {
+      "method": "CR4HudModuleQuests.OnTrackedQuestUpdated",
+      "game_script": "game/gui/hud/modules/hudModuleQuests.ws",
+      "status": "signature matches"
+    },
+    {
+      "method": "CR4HudModuleQuests.OnTrackedQuestObjectivesUpdated",
+      "game_script": "game/gui/hud/modules/hudModuleQuests.ws",
+      "status": "signature matches"
+    },
+    {
+      "method": "CR4HudModuleQuests.OnTrackedQuestObjectiveCounterUpdated",
+      "game_script": "game/gui/hud/modules/hudModuleQuests.ws",
+      "status": "signature matches"
+    },
+    {
+      "method": "CR4Game.OnConfigValueChanged",
+      "game_script": "game/r4Game.ws",
+      "status": "signature matches"
+    }
+  ],
+  "conversions": [
+    {
+      "file": "bin/config/r4game/user_config_matrix/pc/modCompassNavigation.xml",
+      "conversion": "UTF-16 to UTF-8"
+    },
+    {
+      "file": "mods/modModernCompassNavigation/content/ar.w3strings",
+      "conversion": "v162/v163 to v164 UTF-8",
+      "strings": 308,
+      "keys": 308,
+      "content_preserved": true
+    },
+    {
+      "file": "mods/modModernCompassNavigation/content/br.w3strings",
+      "conversion": "v162/v163 to v164 UTF-8",
+      "strings": 308,
+      "keys": 308,
+      "content_preserved": true
+    },
+    {
+      "file": "mods/modModernCompassNavigation/content/cn.w3strings",
+      "conversion": "v162/v163 to v164 UTF-8",
+      "strings": 308,
+      "keys": 308,
+      "content_preserved": true
+    },
+    {
+      "file": "mods/modModernCompassNavigation/content/cz.w3strings",
+      "conversion": "v162/v163 to v164 UTF-8",
+      "strings": 308,
+      "keys": 308,
+      "content_preserved": true
+    },
+    {
+      "file": "mods/modModernCompassNavigation/content/de.w3strings",
+      "conversion": "v162/v163 to v164 UTF-8",
+      "strings": 308,
+      "keys": 308,
+      "content_preserved": true
+    },
+    {
+      "file": "mods/modModernCompassNavigation/content/en.w3strings",
+      "conversion": "v162/v163 to v164 UTF-8",
+      "strings": 308,
+      "keys": 308,
+      "content_preserved": true
+    },
+    {
+      "file": "mods/modModernCompassNavigation/content/es.w3strings",
+      "conversion": "v162/v163 to v164 UTF-8",
+      "strings": 308,
+      "keys": 308,
+      "content_preserved": true
+    },
+    {
+      "file": "mods/modModernCompassNavigation/content/esmx.w3strings",
+      "conversion": "v162/v163 to v164 UTF-8",
+      "strings": 308,
+      "keys": 308,
+      "content_preserved": true
+    },
+    {
+      "file": "mods/modModernCompassNavigation/content/fr.w3strings",
+      "conversion": "v162/v163 to v164 UTF-8",
+      "strings": 308,
+      "keys": 308,
+      "content_preserved": true
+    },
+    {
+      "file": "mods/modModernCompassNavigation/content/hu.w3strings",
+      "conversion": "v162/v163 to v164 UTF-8",
+      "strings": 308,
+      "keys": 308,
+      "content_preserved": true
+    },
+    {
+      "file": "mods/modModernCompassNavigation/content/it.w3strings",
+      "conversion": "v162/v163 to v164 UTF-8",
+      "strings": 308,
+      "keys": 308,
+      "content_preserved": true
+    },
+    {
+      "file": "mods/modModernCompassNavigation/content/jp.w3strings",
+      "conversion": "v162/v163 to v164 UTF-8",
+      "strings": 308,
+      "keys": 308,
+      "content_preserved": true
+    },
+    {
+      "file": "mods/modModernCompassNavigation/content/kr.w3strings",
+      "conversion": "v162/v163 to v164 UTF-8",
+      "strings": 308,
+      "keys": 308,
+      "content_preserved": true
+    },
+    {
+      "file": "mods/modModernCompassNavigation/content/pl.w3strings",
+      "conversion": "v162/v163 to v164 UTF-8",
+      "strings": 308,
+      "keys": 308,
+      "content_preserved": true
+    },
+    {
+      "file": "mods/modModernCompassNavigation/content/ru.w3strings",
+      "conversion": "v162/v163 to v164 UTF-8",
+      "strings": 308,
+      "keys": 308,
+      "content_preserved": true
+    },
+    {
+      "file": "mods/modModernCompassNavigation/content/scripts/local/modCompassHooks.ws",
+      "conversion": "UTF-16 to UTF-8"
+    },
+    {
+      "file": "mods/modModernCompassNavigation/content/scripts/local/modCompassShared.ws",
+      "conversion": "UTF-16 to UTF-8"
+    },
+    {
+      "file": "mods/modModernCompassNavigation/content/tr.w3strings",
+      "conversion": "v162/v163 to v164 UTF-8",
+      "strings": 308,
+      "keys": 308,
+      "content_preserved": true
+    },
+    {
+      "file": "mods/modModernCompassNavigation/content/zh.w3strings",
+      "conversion": "v162/v163 to v164 UTF-8",
+      "strings": 308,
+      "keys": 308,
+      "content_preserved": true
+    }
+  ],
+  "script_changes": [
+    "Use name-typed quest worlds and recognize empty/AN_Undefined worlds",
+    "Encode current area names as integer IDs for FactsSet/FactsQuerySum",
+    "Pass the current area name to GetWorldPathFromAreaType",
+    "Use MCN6_RM_ cache keys to separate name-based area IDs from old numeric areas"
+  ],
+  "source_sha256": {
+    "bin/config/r4game/user_config_matrix/pc/modCompassNavigation.xml": "c6123f399e92ed33441452089f666d6d273669b358eb73b150a9630023760757",
+    "mods/modModernCompassNavigation/content/ar.w3strings": "4c7e5e04c992cfebcf44c27f609ac99238cff69b7da312d0edfdd6d30c930e21",
+    "mods/modModernCompassNavigation/content/blob0.bundle": "b5a485045bb87d7a0b9295325ec9ee42d0869ec04d8c06a661796e24ce2227bf",
+    "mods/modModernCompassNavigation/content/br.w3strings": "936ba3f0bc1b3d7ce1a0135f72c1bc9bf2b79abba0a2833a5dcadc54a57a3a7d",
+    "mods/modModernCompassNavigation/content/cn.w3strings": "defedf0adf2f7dacb9c83c9c16464028ff40ec0206a5ae4184e6a06108dd4989",
+    "mods/modModernCompassNavigation/content/cz.w3strings": "d15f1bc713c3dea671fe54e8ec5196f54f02c6bbef75104cae9a7735cb9d43e9",
+    "mods/modModernCompassNavigation/content/de.w3strings": "d436f5153a30f7b3fe897b8e5063a69f3fa6595cfb21e1a9303add876772364c",
+    "mods/modModernCompassNavigation/content/en.w3strings": "432e955b51d4264a9b225871f3c2c6203274570dd38dbc3c012db76ee608a04b",
+    "mods/modModernCompassNavigation/content/es.w3strings": "aa8f3b9b5546ce1ea3da591dbfee9c83c0b0de3c565d2b4f77589d81141cf797",
+    "mods/modModernCompassNavigation/content/esmx.w3strings": "45dcd2ec852479445c0a55529927668b44dc45534161bc3f3fe2ae70389bb7aa",
+    "mods/modModernCompassNavigation/content/fr.w3strings": "dbf26516967f66008aa9ef3dd809a3b53c1914e83c119a007c69717faad4652c",
+    "mods/modModernCompassNavigation/content/hu.w3strings": "a8c65a5fe15600acb832bfbb42686bc32abe8f85e23767a0a2e98928875ff4d0",
+    "mods/modModernCompassNavigation/content/info.json": "c6fa3e4ae5df1da7cfd2013f3288749da51bd353dcddf850a3285bbce30a22c0",
+    "mods/modModernCompassNavigation/content/it.w3strings": "bf476cd66d9c7728f3657a9519ef928d68cc77f79f62329baa9a9674f7bda5fa",
+    "mods/modModernCompassNavigation/content/jp.w3strings": "2935c695e7437393e15ee1d94e99bcf958f3980d7baebfa2998972764a3e5bc6",
+    "mods/modModernCompassNavigation/content/kr.w3strings": "0908c4e3190bee0fe1b204249a7bbb855caa3a674ef3a5ce8564b8be2bebe934",
+    "mods/modModernCompassNavigation/content/metadata.store": "4b50c7c10bb98d95b65345920149bfb4019e7a87288e44deb620bfdc316bdd56",
+    "mods/modModernCompassNavigation/content/pl.w3strings": "474fe51427d6581f3d05cd5bbdab37a12fd5b38475b0f27ac6c8e301aaeef908",
+    "mods/modModernCompassNavigation/content/ru.w3strings": "5677d5c6663fd1a9d2e5651bcbb13d6f2726b29a8a34116a20d6318a804b628d",
+    "mods/modModernCompassNavigation/content/scripts/local/modCompassHooks.ws": "f7e291fa68112ba653ccb0698e8b00d76d53a04cca5b99c02b78ee915014d0a9",
+    "mods/modModernCompassNavigation/content/scripts/local/modCompassShared.ws": "215efd2764ff6635d166470d169f4d44ba8915224d9a62eba1d40880250c851e",
+    "mods/modModernCompassNavigation/content/tr.w3strings": "e47e152d15c56942eb3ae98852eb63608ad7d733a46381817ef0f1bef025bdb3",
+    "mods/modModernCompassNavigation/content/zh.w3strings": "a27102dc6a26247014ed2d7f7756ca11c4c218b1f2a22e41d2d1f981d82c6670"
+  },
+  "output_sha256": {
+    "README.md": "1feaad82e6c8077350663aca46fdb910a5ec2d63631aef99ad52036243ec294c",
+    "mods/modModernCompassNavigation/content/ar.w3strings": "d2ec7dacd85fbbdf98eb728c6954ae331879c9848be46ded5920c08bdab983ed",
+    "mods/modModernCompassNavigation/content/blob0.bundle": "b5a485045bb87d7a0b9295325ec9ee42d0869ec04d8c06a661796e24ce2227bf",
+    "mods/modModernCompassNavigation/content/br.w3strings": "7da5308acd9c7880af815112e51cae462d02616c969d78949e79a8f7a8693d9b",
+    "mods/modModernCompassNavigation/content/cn.w3strings": "7796222bcabc71b4cb7c4d81b0267494c15c1556fad07f4b06c92de7829c7bfc",
+    "mods/modModernCompassNavigation/content/cz.w3strings": "1e19c9be875bebbdb11fb19fd5eb06cd89e5e77954676cec60e93c8fb27d7417",
+    "mods/modModernCompassNavigation/content/de.w3strings": "d5827b9ce2e8aec29ec3287e537c23b99c2b5eb6ffe387e8b1be4a1480b394f7",
+    "mods/modModernCompassNavigation/content/en.w3strings": "04b4fdbfb9970a4be4bb9a8e535add283fe2c009f445d09a85ef2eb3538f8e1d",
+    "mods/modModernCompassNavigation/content/es.w3strings": "618dc22b1b92fff36acc730594b38e3a716ca6079b79d2993d163c4404206b42",
+    "mods/modModernCompassNavigation/content/esmx.w3strings": "79055b2e71aeebfe865fbd3b7f955b8dc462887a25c3aaac59d8d0f37643ec1a",
+    "mods/modModernCompassNavigation/content/fr.w3strings": "8577d483623fc6ccfc8957159bd8564e7c79722c8d050d6659f8e7a20782d14e",
+    "mods/modModernCompassNavigation/content/hu.w3strings": "5b634c26b4a03d59ef462d75a76a64f1e8e992259c5ab26effd566174fdabc41",
+    "mods/modModernCompassNavigation/content/info.json": "519010848e7d70944264a6e8addc38dfbf38d5625cb95bbbe75d687db21e01e0",
+    "mods/modModernCompassNavigation/content/it.w3strings": "b0786363ec2b3b96c836b04a33782ccec1d6e38cbf788b5edac414b8ffc27cf0",
+    "mods/modModernCompassNavigation/content/jp.w3strings": "1a0330c3ba239cfca4b31b1d79ad1d9b438e5328bc60465a06bd0b5f1bacf0e8",
+    "mods/modModernCompassNavigation/content/kr.w3strings": "7ab571661b5a1de059e9cf4f263dd25a45a31d305cd504970f6888bd7bc6b5d1",
+    "mods/modModernCompassNavigation/content/metadata.store": "4b50c7c10bb98d95b65345920149bfb4019e7a87288e44deb620bfdc316bdd56",
+    "mods/modModernCompassNavigation/content/pl.w3strings": "2c1fba23b5c1b8cc5691892a5a543bc9e7eac1d635f80943ae369de605072dd1",
+    "mods/modModernCompassNavigation/content/ru.w3strings": "db2a04ffc91b87486b32f4c8a165593dfa1f3cd466f748cd9b805268db44802c",
+    "mods/modModernCompassNavigation/content/tr.w3strings": "021a14a9e60e9f534b0eb0d203c193c552e29a44a1515ab5e753fd5039ccebe8",
+    "mods/modModernCompassNavigation/content/zh.w3strings": "d50dafcd15f98e234ae7b1990913bbfffe93cf36067883b2be4954a27a36419f",
+    "mods/modModernCompassNavigation/content/scripts/local/modCompassHooks.ws": "155ef55fd0d2bb002f202bf7a241894d2e1872ec9b2c8609952300d3ab885581",
+    "mods/modModernCompassNavigation/content/scripts/local/modCompassShared.ws": "e1eb79d68d4893a005d25d1615e6193df979291dc02c804a4677681e754d11f0",
+    "bin/config/r4game/user_config_matrix/pc/modCompassNavigation.xml": "cdddf966c50d741415c164fc663f6bb9614f1449af8874fe2f2ef32ea1743688"
+  },
+  "runtime_tested": false,
+  "remaining_checks": [
+    "Game script compilation",
+    "Compass UI rendering",
+    "Menu loading and translated labels",
+    "Quest scan restores tracking",
+    "Quick tracking",
+    "Fast travel and save/reload"
+  ]
+}

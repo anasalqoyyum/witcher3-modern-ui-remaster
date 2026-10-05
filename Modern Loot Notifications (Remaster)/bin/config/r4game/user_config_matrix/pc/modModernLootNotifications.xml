@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<UserConfig>
+	<Group id="ModernLootNotifications" displayName="Mods.mln_menu">
+		<PresetsArray>
+			<Preset id="0" displayName="mln_preset_right">
+				<Entry varId="MLNAlign" value="0"/>
+				<Entry varId="MLNPosX" value="95"/>
+				<Entry varId="MLNPosY" value="60"/>
+				<Entry varId="MLNScale" value="55"/>
+				<Entry varId="MLNMaxVisible" value="5"/>
+				<Entry varId="MLNHold" value="2"/>
+			</Preset>
+			<Preset id="1" displayName="mln_preset_left">
+				<Entry varId="MLNAlign" value="1"/>
+				<Entry varId="MLNPosX" value="5"/>
+				<Entry varId="MLNPosY" value="60"/>
+				<Entry varId="MLNScale" value="55"/>
+				<Entry varId="MLNMaxVisible" value="5"/>
+				<Entry varId="MLNHold" value="2"/>
+			</Preset>
+		</PresetsArray>
+		<VisibleVars>
+			<Var id="MLNAlign" displayName="mln_align" displayType="OPTIONS" tags="customNames">
+				<OptionsArray>
+					<Option id="0" displayName="mln_align_right">
+						<Entry varId="MLNAlign" value="0"/>
+					</Option>
+					<Option id="1" displayName="mln_align_left">
+						<Entry varId="MLNAlign" value="1"/>
+					</Option>
+				</OptionsArray>
+			</Var>
+			<Var id="MLNPosX" displayName="mln_pos_x" displayType="SLIDER;1;99;98"/>
+			<Var id="MLNPosY" displayName="mln_pos_y" displayType="SLIDER;1;99;98"/>
+			<Var id="MLNScale" displayName="mln_scale" displayType="SLIDER;40;120;16"/>
+			<Var id="MLNMaxVisible" displayName="mln_max" displayType="SLIDER;1;8;7"/>
+			<Var id="MLNHold" displayName="mln_hold" displayType="SLIDER;1;6;10"/>
+		</VisibleVars>
+	</Group>
+</UserConfig>
