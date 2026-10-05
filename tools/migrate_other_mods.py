@@ -37,8 +37,13 @@ def read_text(data: bytes) -> str:
 
 def check_hooks(text: str, game_root: Path) -> list[str]:
     checks = []
-    pattern = r"@wrapMethod\(\s*(\w+)\s*\)\s*(?:public\s+)?function\s+(\w+)\s*\(([^)]*)\)\s*(?::\s*(\w+))?"
-    for class_name, method, arguments, return_type in re.findall(pattern, text):
+    pattern = r"\s*function\s+(\w+)\s*\(([^)]*)\)\s*(?::\s*(\w+))?"
+    for annotation in re.finditer(r"@wrapMethod\(\s*(\w+)\s*\)", text):
+        class_name = annotation[1]
+        signature = re.match(pattern, text[annotation.end():])
+        if not signature:
+            raise ValueError(f"Invalid wrapper for {class_name}: expected function immediately after @wrapMethod")
+        method, arguments, return_type = signature.groups()
         base = read_text((game_root / "content/content0/scripts" / HOOK_CLASSES[class_name]).read_bytes())
         found = re.search(r"\bfunction\s+" + method + r"\s*\(([^)]*)\)\s*(?::\s*(\w+))?", base)
         if not found or re.sub(r"\s", "", arguments) != re.sub(r"\s", "", found[1]) or (return_type or "void") != (found[2] or "void"):

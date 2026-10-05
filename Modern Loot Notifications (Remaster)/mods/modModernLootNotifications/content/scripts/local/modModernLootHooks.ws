@@ -1,5 +1,5 @@
 @wrapMethod( CR4HudModuleLootFeed )
-public function AddItemToQueue( item : SItemChangedData )
+function AddItemToQueue( item : SItemChangedData )
 {
 	var hud : CR4ScriptedHud;
 
